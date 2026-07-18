@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1" />
+  <title>Remi Cookies</title>
+  <meta name="description" content="دفتر مبيعات ومشتريات وأرباح كعكات الكوكيز" />
+
+  <!-- PWA / Add to Home Screen -->
+  <link rel="manifest" href="./manifest.json" />
+  <meta name="theme-color" content="#D8698F" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Remi Cookies" />
+  <link rel="apple-touch-icon" href="./icon-180.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png" />
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div id="app">
+    <div class="loading-note">...جاري التحميل</div>
+  </div>
+  <div id="toast" style="position:fixed; bottom:18px; left:50%; transform:translateX(-50%); background:#4B2E22; color:#FBE1EA; padding:8px 16px; border-radius:20px; font-size:12.5px; font-family:'Tajawal',sans-serif; opacity:0; pointer-events:none; transition:opacity .25s ease; z-index:50;"></div>
+  <style>#toast.show{opacity:1;}</style>
+  <script src="./script.js"></script>
+</body>
+</html>
